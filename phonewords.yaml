@@ -1,0 +1,31 @@
+# PhoneWords Configuration
+# Place this file next to the phonewords executable (or next to the 'words' file).
+#
+# Environment variables override/merge with these settings:
+#   PHONEWORDS_BANNED_WORDS  - comma-separated list of words to ban
+#   PHONEWORDS_EXTRA_WORDS   - comma-separated list of words to add
+
+# Words to exclude from results (case-insensitive).
+# These words will never appear in match output.
+# Example:
+# banned_words:
+#   - "badword"
+#   - "offensive"
+#   - "too" or sound like number (2)
+banned_words: 
+  - "too"
+
+# Extra words to add to the dictionary.
+# These are checked in addition to the 'words' file.
+# Example:
+# extra_words:
+#   - "mycompany"
+#   - "mybrand"
+extra_words: 
+  - "app"
+  - "ai"
+  - "uk"
+  - "hk"
+  - "zg"
+  - "cn"
+  - "iOS"

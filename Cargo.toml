@@ -1,0 +1,13 @@
+[package]
+name = "phonewords"
+version = "1.0.1"
+authors = [
+    "Christopher Welborn <cj@welbornprod.com>",
+    "Thomas Bahn <thomas@thomas-bahn.net>"
+]
+
+[dependencies]
+clippy = {version = "*", optional = true}
+itertools = "*"
+serde = { version = "1", features = ["derive"] }
+serde_yaml = "0.9"
